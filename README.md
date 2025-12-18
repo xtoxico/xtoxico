@@ -20,6 +20,7 @@ I bridge the gap between **Business Strategy** and **Hardcore Engineering**. Cur
 
 #### 🚀 Featured Projects
 * **[TachyonTerm](https://github.com/xtoxico/tachyonterm):** A modern, AI-integrated terminal emulator written in **Rust**.
-* **[Neuronano](https://github.com/xtoxico/neuronano):** A scratch implementation of neural networks to understand the math behind AI.
+* **[NeuroNano](https://github.com/xtoxico/neuronano):** A minimalist TUI text editor inspired by GNU Nano, re-engineered in **Rust** to bring Native AI to bare-metal environments (SSH/Docker).
+
 
 [LinkedIn Profile](https://www.linkedin.com/in/antoniotiradopena/) • [My Website](http://www.antoniotirado.com)
